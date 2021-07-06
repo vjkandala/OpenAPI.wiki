@@ -8,6 +8,8 @@ OpenAPI : Udemy - OpenAPI - Beginners to Guru
 
 * Backed by Schema - defines datatype and properties 
 
-* OpenAPI Tools - converters, validatorts
+* OpenAPI Tools - converters, validators etc
 
 * OpenAPI CodeGen - UsingCodeGen we can generate server side Code.
+
+
